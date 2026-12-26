@@ -1,0 +1,5 @@
+- { slug: ai, name: AI }
+- { slug: arduino, name: Arduino }
+- { slug: off_topic, name: Off Topic }
+- { slug: raspberry-pi, name: Raspberry Pi }
+- { slug: web, name: Web }

@@ -1,0 +1,6 @@
+---
+layout: page
+---
+<ul class="list">
+{% for p in site.categories[page.category] %}<li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a> {% include fecha.html date=p.date %}</li>
+{% endfor %}</ul>

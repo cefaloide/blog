@@ -1,0 +1,9 @@
+# Copiar al principio de /blog/.htaccess en joanruedapauweb.com
+# SOLO cuando el blog nuevo esté publicado y comprobado.
+# Usa 302 para probar; cámbialo a 301 cuando todo funcione.
+RewriteEngine On
+RewriteRule ^wp-(admin|login|content|includes) - [L]
+RewriteRule ^(index\.php/)?(comments/)?feed/?$ https://cefaloide.github.io/blog/feed.xml [R=302,L]
+RewriteRule ^(index\.php/)?tag/([^/]+)/?.*$ https://cefaloide.github.io/blog/etiquetas/#$2 [R=302,NE,L]
+RewriteRule ^(index\.php/)?page/.*$ https://cefaloide.github.io/blog/ [R=302,L]
+RewriteRule ^(index\.php/?)?(.*)$ https://cefaloide.github.io/blog/$2 [R=302,L]

@@ -1,0 +1,10 @@
+---
+title: Etiquetas
+permalink: /etiquetas/
+---
+{% assign tags = site.tags | sort %}
+{% for t in tags %}<h2 id="{{ t[0] | slugify }}">{{ t[0] }}</h2>
+<ul class="list">
+{% for p in t[1] %}<li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a> {% include fecha.html date=p.date %}</li>
+{% endfor %}</ul>
+{% endfor %}

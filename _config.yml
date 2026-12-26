@@ -1,0 +1,33 @@
+title: Cosas Joan
+description: Conjunto de información útil
+lang: es
+locale: es_ES
+author: Joan Rueda
+
+url: "https://cefaloide.github.io"
+baseurl: "/blog"
+
+permalink: /:year/:month/:day/:title/
+timezone: Europe/Madrid
+excerpt_separator: "<!--more-->"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  # El texto ya lleva sus propias comillas y guiones tipográficos
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols: { hellip: "...", mdash: "---", ndash: "--", laquo: "<<", raquo: ">>", laquo_space: "<< ", raquo_space: " >>" }
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-redirect-from
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+exclude: [README.md, docs, Gemfile, Gemfile.lock, vendor]

@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="card">
+<h1>{{ page.title | escape }}</h1>
+{{ content }}
+{% include meta.html post=page %}
+</article>
+{% assign comments = site.data.comments[page.slug] %}
+{% if comments %}
+<section class="card comments" id="comments">
+<h2>{{ comments.size }} {% if comments.size == 1 %}comentario{% else %}comentarios{% endif %}</h2>
+{% for c in comments %}<article id="comment-{{ c.id }}"{% if c.reply_to %} class="reply"{% endif %}>
+<p class="who"><strong>{{ c.author | escape }}</strong>{% if c.reply_to %} en respuesta a <a href="#comment-{{ c.reply_to }}">{{ c.reply_name | escape }}</a>{% endif %} · {% include fecha.html date=c.date %}</p>
+{{ c.html }}
+</article>
+{% endfor %}
+</section>
+{% endif %}
+<nav class="card prevnext" aria-label="Entradas">
+{% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>Anterior</small>{{ page.previous.title | escape }}</a>{% endif %}
+{% if page.next %}<a href="{{ page.next.url | relative_url }}"><small>Siguiente</small>{{ page.next.title | escape }}</a>{% endif %}
+</nav>

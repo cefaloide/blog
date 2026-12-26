@@ -1,0 +1,145 @@
+# Comentarios importados de WordPress
+arduino-serial-mp3-player-yx5300-es:
+- id: 20
+  author: baltazar quiroz
+  date: '2017-09-21 11:32:43'
+  html: <p>quisiera saber quienes son, y cuando fue publicado este pagina web. fecha de publicacion. Deseo su referencia bibliografica para un trabajo.</p>
+- id: 21
+  author: Joan
+  date: '2017-09-21 12:46:34'
+  html: '<p>Hola Baltazar,<br/>
+
+    soy el dueño del blog, me llamo Joan Rueda y esta entrada se publicó el 7 de Febrero del 2017.</p>
+
+    <p>Un saludo!</p>'
+  reply_to: 20
+  reply_name: baltazar quiroz
+- id: 22
+  author: baltazar quiroz
+  date: '2017-09-21 14:03:21'
+  html: <p>en que ciudad fue publicada</p>
+  reply_to: 21
+  reply_name: Joan
+- id: 23
+  author: Joan
+  date: '2017-09-21 16:11:18'
+  html: <p>Barcelona</p>
+  reply_to: 22
+  reply_name: baltazar quiroz
+- id: 24
+  author: David
+  date: '2017-09-29 23:02:47'
+  html: '<p>estimado, esta muy interesante tu articulo sobre el catalex hay muy poca información sobre este mp3 player, pero quiero hacerte una consulta, ojalá me respondas.</p>
+
+    <p>yo quiero agregar este mp3 a un pinball que estoy haciendo, y solo me gustaria que al momento de golpear algun switch este emita un audio,  lo demás no es importante para mi, entonces como puedo hacerlo para que solo funciona la accion «Play» </p>
+
+    <p>tu definiste todas las acciones, yo pensaria solo en Play, stop y dejar un volumen fijo, sera posible hacer eso?</p>
+
+    <p>Saludos y gracias por las explicaciones sobre este mp3.</p>'
+- id: 25
+  author: arturo márquez
+  date: '2017-10-04 03:22:27'
+  html: <p>Mil gracias Joan, desde El Salvador… tu programa me ayudo mucho en un proyecto…</p>
+- id: 26
+  author: Andres Gonzalez P.
+  date: '2017-10-16 05:00:58'
+  html: '<p>Hola Joan, esta entrada me ha servido mucho para trabajar con el módulo catalex. Gracias por eso.</p>
+
+    <p>Aprovecho de preguntarte si sabes como podría hacer que el módulo reproduzca mp3s de forma aleatoria (shuffle). He revisado el manual del módulo y no aparece el comando, pero puede que el documento que tengo sea muy viejo (2015). Desde ya te lo agradezco.</p>'
+- id: 38
+  author: Javi
+  date: '2018-04-02 15:30:22'
+  html: '<p>aqui tienes aleatorio<br/>
+
+    <a href="https://www.youtube.com/watch?v=m6QgmEs3_JE" rel="nofollow ugc">https://www.youtube.com/watch?v=m6QgmEs3_JE</a></p>'
+  reply_to: 26
+  reply_name: Andres Gonzalez P.
+- id: 29
+  author: CAMILO CORAL
+  date: '2017-11-06 20:59:25'
+  html: <p>Hola joan, esta entrada me ha servido mucho, pero quisiera saber como hago para darle play a un archivo en especifico de la SD a traves de la deteccion de una tarjeta RFID. te agradeceria mucho tu colaboracion y experiencia ya que llevo varios dias tratando de hacerlo sin obtener un buen resultado. Gracias de nuevo</p>
+- id: 41
+  author: Efren Cordero
+  date: '2018-04-23 21:37:54'
+  html: <p>Hola que tal , podrías ayudarme, me gustaría que al momento de presionar un botón  este emita un audio y que al volverlo a presionar emita otro audio,  únicamente la opción de play es la que me interesa, gracias por tu ayuda, ojala puedas ayudarme.</p>
+- id: 44
+  author: Fausto Odalid
+  date: '2018-05-12 15:37:00'
+  html: "<p>Hola,<br/>\nEsta muy bien el tutorial y funciona bien.<br/>\nPero como puedo hacer para reproducir una solo música, una sola vez teniendo 20 audios diferentes.</p>\n<p>Me explico mi programa tendrá 20 eventos deferentes y quiero que para cada evento reproducir un audio.</p>\n<p>Estos son algunos eventos<br/>\n-Alta temperatura<br/>\n-Alta Humedad<br/>\net</p>\n<p>intente algo como esto…</p>\n<p>void sendMP3Command() {<br/>\n  switch (modo) {<br/>\n    case 1:<br/>\n      Serial.println(«Play «);<br/>\n      sendCommand(CMD_PLAY, 0);<br/>\n      break;</p>\n<p>  }<br/>\n}</p>\n<p>void lectura()<br/>\n{<br/>\n if (Serial.available() &gt; 0)<br/>\n   {<br/>\n      String str = Serial.readStringUntil(‘\\n’);<br/>\n        modo = str.toInt();</p>\n<p>   }<br/>\n}</p>\n<p>void loop()<br/>\n{<br/>\nsendMP3Command();<br/>\nlectura();</p>\n<p>Serial.println(modo);<br/>\n  // Check for the answer.<br/>\n  if (mp3.available())<br/>\n  {<br/>\n    Serial.println(decodeMP3Answer());<br/>\n\
+    \  }<br/>\n  delay(100);<br/>\n}</p>\n<p> pero no funciona,</p>"
+- id: 810
+  author: jon
+  date: '2020-04-15 05:22:54'
+  html: '<p>Hola Joan, muchas gracias por compartir la explicación del uso de este módulo, me ha valido para mi proyecto te pondré en las referencias del código cuando lo comparta.</p>
+
+    <p>Un saludo</p>'
+- id: 1012
+  author: Thomas
+  date: '2020-11-11 17:26:59'
+  html: '<p>hello, did you get query file count to work? I always get 0x41 (data received correctly) but not the number of containing files</p>
+
+    <p>thank you<br/>
+
+    Thomas</p>'
+- id: 1014
+  author: mario hdz
+  date: '2020-11-23 21:17:56'
+  html: <p>disculpa ,me podrias ayudar por favor con mi consulta . sabes  si este modulo puede reproducir wav simultaneamente ,osea 2 o 3 archivos wav al mismo tiempo.grcs</p>
+- id: 1021
+  author: Christian
+  date: '2021-01-20 20:14:06'
+  html: '<p>Hola Joan,</p>
+
+    <p>Sorry that I cannot write/speak Spanish proberly.<br/>
+
+    But «muchas gracias senor!!!»<br/>
+
+    After 2 weeks of endless trials, different Micro SD cards, 3 YX5300, Nano, Uno and Mega. Different libraries and codes. Different pin connections.<br/>
+
+    Endless copies of MP3 files and card formattig I was about to give up my project.<br/>
+
+    Then I found your page and gave it a try.<br/>
+
+    I tried your code and suddenly the assembly played!!! 🙂<br/>
+
+    I have no idea why, but it works!</p>
+
+    <p>Thanks a lot for sharing!<br/>
+
+    Best from Germany<br/>
+
+    Christian</p>'
+- id: 1037
+  author: xavi pc
+  date: '2021-06-11 16:04:04'
+  html: <p>Hola espero que estés muy bien, sabes si puedo usarlo con una raspberry pi zero w?</p>
+chrome-kiosk-incognito:
+- id: 105
+  author: Manuel
+  date: '2018-10-25 18:32:07'
+  html: <p>Se puede estableces crhome como navegador predeterminado con un bat?</p>
+- id: 1005
+  author: pepito grillo
+  date: '2020-07-18 20:14:09'
+  html: '<p>si soloa tienes que poner start seguido de chrome.ext<br/>
+
+    ejemplo start chorme.exe <a href="https://www.google.com" rel="nofollow ugc">https://www.google.com</a></p>'
+  reply_to: 105
+  reply_name: Manuel
+- id: 785
+  author: Jose
+  date: '2019-11-14 11:33:32'
+  html: <p>¿Hay alguna guía completa de estos comandos?</p>
+pantalla-oled-4pin-arduino:
+- id: 36
+  author: Souricier
+  date: '2018-01-05 21:37:04'
+  html: '<p>Merci pour cet excellent tutoriel sur l’utilisation du MP3 avec l’arduino.<br/>
+
+    Le code est vraiment bon et très complet.<br/>
+
+    Merci encore</p>'
+- id: 155
+  author: kevin jacque
+  date: '2019-03-26 17:20:48'
+  html: <p>sabes si puedo modificar los pines donde se conecta la oled, por ejemplo conectar el puerto SCL poder conectarlo a un pin d4 o cualquiera que sea digital?</p>

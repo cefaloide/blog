@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% for post in site.posts %}
+<article class="card">
+<h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+{{ post.excerpt }}
+{% if post.content contains site.excerpt_separator %}<p><a href="{{ post.url | relative_url }}" aria-label="Sigue leyendo {{ post.title | escape }}">Sigue leyendo</a></p>{% endif %}
+{% include meta.html post=post %}
+</article>
+{% endfor %}

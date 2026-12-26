@@ -1,0 +1,27 @@
+---
+title: Buscar
+permalink: /buscar/
+sitemap: false
+---
+<form role="search"><input type="search" name="q" id="q" aria-label="Buscar"></form>
+<p id="status" role="status"></p>
+<ul class="list" id="results"></ul>
+<script>
+(async () => {
+  const q = (new URLSearchParams(location.search).get('q') || '').trim();
+  document.getElementById('q').value = q;
+  if (!q) return;
+  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const status = document.getElementById('status');
+  try {
+    const posts = await (await fetch('{{ "/search.json" | relative_url }}')).json();
+    const words = norm(q).split(/\s+/);
+    const hits = posts.filter(p => { const t = norm(p.title + ' ' + p.tags + ' ' + p.text); return words.every(w => t.includes(w)); });
+    status.textContent = hits.length ? `Resultados para «${q}»: ${hits.length}` : `No hay resultados para «${q}».`;
+    for (const p of hits) {
+      const a = Object.assign(document.createElement('a'), { href: p.url, textContent: p.title });
+      const li = document.createElement('li'); li.append(a); document.getElementById('results').append(li);
+    }
+  } catch { status.textContent = 'No se ha podido cargar el buscador.'; }
+})();
+</script>

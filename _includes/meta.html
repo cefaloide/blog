@@ -1,0 +1,5 @@
+<footer class="meta">
+  {% include fecha.html date=include.post.date %}
+  {% for c in include.post.categories %}{% assign cat = site.data.categories | where: "name", c | first %}<a href="{{ '/category/' | append: cat.slug | append: '/' | relative_url }}">{{ c }}</a>{% endfor %}
+  {% for t in include.post.tags %}<a href="{{ '/etiquetas/' | relative_url }}#{{ t | slugify }}">#{{ t }}</a> {% endfor %}
+</footer>
